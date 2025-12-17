@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+# Sitemap (if you have one)
+# Sitemap: https://your-domain.com/sitemap.xml
+

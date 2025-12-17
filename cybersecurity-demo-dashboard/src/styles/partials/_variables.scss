@@ -1,0 +1,398 @@
+:root {
+  --header-height: 69px;
+  --footer-height: 318px;
+
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  /* Cool slate neutrals (brightened lights, slightly deeper darks) */
+  --ink-900: #0c1422; /* deeper blue-black */
+  --ink-800: #182235; /* deeper slate */
+  --ink-700: #2e3a4e; /* cooler, a hair darker */
+  --ink-600: #43546a; /* UI icons / secondary text */
+  --ink-500: #5e6f86; /* neutral body text on dark */
+  --ink-400: #8ea0b6; /* subtle borders / disabled */
+  --ink-300: #d6e3f3; /* default borders (brighter) */
+  --ink-200: #eaf2fb; /* light dividers (brighter) */
+  --ink-100: #f6f9ff; /* surfaces on light (bluer white) */
+  --ink-50: #fbfdff; /* page background on light */
+
+  /* Brand ramp (from your new image) */
+  --brand-900: #283d59; /* deep steel navy */
+  --brand-800: #214a6f;
+  --brand-700: #056cf2; /* vivid blue (primary) */
+  --brand-600: #2ea7f2; /* sky */
+  --brand-500: #35bdf2; /* light sky */
+  --brand-400: #63f2e4; /* aqua */
+  --brand-300: #a3f7f0; /* tint */
+  --brand-200: #d3fbf7; /* very light tint */
+  --brand-100: #eafdfb; /* near-white aqua */
+  --brand-50: #f6feff; /* ultra-light brand tint */
+
+  /* Core tokens */
+  --bg: var(--ink-100);
+  --header-bg: var(--ink-50);
+
+  --muted: var(--ink-700);
+  // --border: var(--ink-300);
+  --border: color-mix(in oklab, var(--ink-300) 84%, var(--brand-700) 16%);
+  --primary: var(--brand-800);
+  --on-primary: #ffffff;
+  --white: #ffffff;
+
+  // Font size variables (for use with font-size property)
+  --font-xs: clamp(1.0rem, 2vw, 1.2rem);
+  --font-sm: clamp(1.2rem, 2vw, 1.4rem);
+  --font-md: clamp(1.4rem, 2vw, 1.6rem);
+  --font-lg: clamp(1.6rem, 2vw, 1.8rem);
+  --font-xl: clamp(1.8rem, 2vw, 2rem);
+  --font-2xl: clamp(2rem, 2vw, 2.4rem);
+  --font-3xl: clamp(2.4rem, 2vw, 3.6rem);
+  --font-h1: clamp(2.2rem, 4.5vw, 3.2rem);
+  --font-h2: clamp(1.6rem, 3.5vw, 2.2rem);
+  --font-h3: clamp(1.4rem, 2.5vw, 1.8rem);
+  
+  // Font shorthand variables (for use with font property)
+  --font-default: 500 clamp(1.4rem, 2vw, 1.6rem)/1.6 sans-serif;
+
+
+  /* Accent set (unchanged) */
+  /* Secondary color (hex) and derived HSL for tooling/variants */
+  --secondary: #00d1b8;
+  --secondary-alt: color-mix(in oklab, var(--secondary) 70%, black 30%);
+  /* Split H/S/L so callers can override components via var(--secondary-h|s|l) */
+  --secondary-h: 173;
+  --secondary-s: 100%;
+  --secondary-l: 41%;
+  // Prevent Sass from trying to evaluate hsl() with CSS variables by outputting
+  // a raw string that becomes: hsl(var(--secondary-h), var(--secondary-s), var(--secondary-l))
+  --secondary-hsl: unquote(
+    'hsl(var(--secondary-h), var(--secondary-s), var(--secondary-l))'
+  );
+  --on-secondary: #0c1117;
+
+  --accent: #ff2d9b;
+  --accent-2: var(--secondary);
+
+  --warning: #ffc857;
+  --danger: #e11d48;
+  --danger2: #8e0825;
+  --danger-btn: #e11d48;
+  --danger-dark-mode: #e11d48;
+
+  /* Derived neutral ramp (auto) */
+  --neutral-100: color-mix(in oklab, var(--bg) 94%, white 6%);
+  --neutral-200: color-mix(in oklab, var(--bg) 88%, white 12%);
+  --neutral-300: var(--ink-300);
+  --neutral-400: color-mix(in oklab, var(--ink-300) 60%, var(--ink-600) 40%);
+  --neutral-500: color-mix(in oklab, var(--ink-300) 35%, var(--ink-600) 65%);
+  --neutral-600: var(--ink-600);
+  --neutral-700: color-mix(in oklab, var(--ink-600) 30%, var(--ink-900) 70%);
+  --neutral-800: color-mix(in oklab, var(--ink-600) 15%, var(--ink-900) 85%);
+  --neutral-900: var(--ink-900);
+
+  /* Radii */
+  --radius-round: 99.9rem;
+  --radius-round-left: 99.9rem 0 0 99.9rem;
+  --radius-round-right: 0 99.9rem 99.9rem 0;
+  --radius-round-bottom: 0 0 99.9rem 99.9rem;
+  --radius-round-top: 99.9rem 99.9rem 0 0;
+  --radius-xlg: 3.2rem;
+  --radius-lg: 2.4rem;
+  --radius-lg-round-left: 2.4rem 0 0 2.4rem;
+  --radius-lg-round-left-top: 2.4rem 0 0 0;
+  --radius-lg-round-left-bottom: 0 0 0 2.4rem;
+  --radius-lg-round-right: 0 2.4rem 2.4rem 0;
+  --radius-lg-round-right-top: 0 2.4rem 0 0;
+  --radius-lg-round-right-bottom: 0 0 2.4rem 0;
+  --radius-lg-round-bottom: 0 0 2.4rem 2.4rem;
+  --radius-lg-round-top: 2.4rem 2.4rem 0 0;
+  --radius-md: 1.6rem;
+  --radius-md-round-bottom: 0 0 1.6rem 1.6rem;
+  --radius-sm: 0.8rem;
+  --radius-xs: 0.4rem;
+  --radius-pill: 999px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-sm:
+    0 1px 3px rgba(13, 13, 13, 0.06), 0 1px 3px rgba(13, 13, 13, 0.06);
+  --shadow-md:
+    0 2px 6px rgba(13, 13, 13, 0.08), 0 2px 6px rgba(13, 13, 13, 0.06);
+  --shadow-lg:
+    0 3px 9px rgba(13, 13, 13, 0.1), 0 3px 9px rgba(13, 13, 13, 0.07);
+  --shadow-xlg:
+    0 4px 12px rgba(13, 13, 13, 0.12), 0 4px 12px rgba(13, 13, 13, 0.08);
+
+
+     /* Color variables (preserved from original) */
+  --color-text: var(--ink-900);
+  --color-text-secondary: var(--ink-700);
+  --color-text-muted: var(--ink-500);
+  --color-text-white: var(--ink-50);
+  --color-text-white-secondary: var(--ink-400);
+  --color-border: var(--ink-400);
+  --color-low: #388e3c;
+  --color-medium: #fbc02d;
+  --color-high: #f57c00;
+  --color-critical: #d32f2f;
+  --color-info: #1976d2;
+  --color-open: #1976d2;
+  --color-in-progress: #f57c00;
+  --color-resolved: #388e3c;
+
+  /* Semantic aliases */
+  --success: var(--accent-2);
+  --on-success: #0c1117;
+  --info: var(--brand-500);
+  --on-info: #0c1117;
+
+  /* Surfaces (nudged brighter for balance) */
+  --surface-0: var(--bg);
+  --surface-1: color-mix(in oklab, var(--bg) 94%, white 6%);
+  --surface-2: color-mix(in oklab, var(--bg) 88%, white 12%);
+  --surface-3: color-mix(in oklab, var(--bg) 82%, white 18%);
+  --surface-inverse: color-mix(in oklab, var(--color-text) 92%, black 8%);
+
+  /* Borders */
+  --border-muted: var(--border);
+  --border-strong: color-mix(in oklab, var(--border) 60%, var(--color-text) 20%);
+
+  /* Focus ring */
+  --ring-color: color-mix(in oklab, var(--brand-500) 42%, transparent);
+  --ring-width: 3px;
+
+  /* Spacing */
+  --space-1: 0.4rem;
+  --space-2: 0.8rem;
+  --space-3: 1.2rem;
+  --space-4: 1.6rem;
+  --space-5: 2.4rem;
+  --space-6: 3.2rem;
+  --space-7: 4.8rem;
+  --space-8: 6.4rem;
+
+  --fs-xs: 1.2rem;
+  --fs-sm: 1.4rem;
+  --fs-md: 1.6rem;
+  --fs-lg: 1.8rem;
+  --fs-xl: 2rem;
+  --fs-2xl: 2.4rem;
+  --fs-3xl: clamp(2.8rem, 4.2vw, 3.6rem);
+  --fs-h1-min: 2.2rem;
+  --fs-h1-vw: 4.5vw;
+  --fs-h1-max: 3.2rem;
+  --fs-h2-min: 1.6rem;
+  --fs-h2-vw: 3.5vw;
+  --fs-h2-max: 2.2rem;
+  --scale-step: 0.8;
+
+  --lh-tight: 1.2;
+  --lh-normal: 1.6;
+
+  /* Motion */
+  --dur-fast: 120ms;
+  --dur: 180ms;
+  --dur-slow: 260ms;
+  --ease-out: cubic-bezier(0.22, 0.8, 0.26, 1);
+  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Z-index */
+  --z-header: 50;
+  --z-dropdown: 200;
+  --z-popover: 400;
+  --z-modal: 1000;
+  --z-toast: 1100;
+
+  /* Gradients */
+  --grad-brand: linear-gradient(
+    135deg,
+    var(--brand-700) 0%,
+    var(--brand-400) 100%
+  );
+  --grad-hero: linear-gradient(
+    135deg,
+    var(--brand-700) 0%,
+    var(--brand-400) 100%
+  );
+  --grad-hero-reverse: linear-gradient(
+    135deg,
+    var(--brand-400) 0%,
+    var(--brand-700) 100%
+  );
+  --card-bg: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.9),
+    rgba(255, 255, 255, 1)
+  );
+
+  /* Charts */
+  --chart-1: var(--brand-700);
+  --chart-2: var(--brand-600);
+  --chart-3: var(--brand-500);
+  --chart-4: var(--brand-400);
+  --chart-5: #00d1b8;
+  --chart-6: #ff2d9b;
+  --chart-7: #5e6f86; /* neutral mid */
+  --chart-8: #283d59; /* deep navy */
+
+ 
+
+  /* Additional variables from original */
+  --background-card: var(--ink-200);
+  --background-card-2: var(--ink-300);
+  --background-card-3: var(--ink-400);
+
+  --padding-default: 1.6rem;
+  --radii-sm: 0.4rem;
+  --radii-default: 0.8rem;
+  --drop-shadow-default: 0px 4px 8px 0px rgba(10, 22, 70, 0.15);
+}
+
+/* Dark scheme */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: var(--ink-800);
+    --header-bg: var(--ink-900);
+
+    --color-text: color-mix(
+      in oklab,
+      var(--ink-50) 88%,
+      white 12%
+    ); /* a touch softer */
+    --color-text-secondary: color-mix(
+      in oklab,
+      var(--ink-200) 88%,
+      white 12%
+    ); 
+    --color-text-muted: color-mix(
+      in oklab,
+      var(--ink-400) 88%,
+      white 12%
+    ); 
+    --color-border: color-mix(
+      in oklab,
+      var(--ink-600) 88%,
+      white 12%
+    ); 
+
+    --muted: color-mix(in oklab, var(--ink-600) 40%, white 60%);
+    --border: color-mix(in oklab, var(--ink-900) 68%, var(--ink-600) 32%);
+
+    --background-card: var(--ink-700);
+    --background-card-2: var(--ink-600);
+    --background-card-3: var(--ink-500);
+
+    --primary: var(--brand-800);
+    --primary-dark-mode: #7db4fc;
+    --on-primary: #ffffff;
+    --secondary: #00d1b8;
+    --secondary-h: 173;
+    --secondary-s: 100%;
+    --secondary-l: 41%;
+    --secondary-hsl: unquote(
+      'hsl(var(--secondary-h), var(--secondary-s), var(--secondary-l))'
+    );
+    --on-secondary: #0c1117;
+
+    --surface-1: color-mix(in oklab, var(--bg) 95%, white 5%);
+    --surface-2: color-mix(in oklab, var(--bg) 91%, white 9%);
+    --surface-3: color-mix(in oklab, var(--bg) 87%, white 13%);
+    --surface-inverse: color-mix(in oklab, var(--color-text) 90%, black 10%);
+
+    --border-strong: color-mix(in oklab, var(--border) 58%, var(--color-text) 24%);
+    --ring-color: color-mix(in oklab, var(--brand-500) 52%, transparent);
+
+    --danger: #ff4762;
+    --danger-btn: #e11d48;
+    --danger-dark-mode: #ff91a2;
+  }
+}
+
+/* Theme override from toggle */
+html[data-theme='light'] {
+  --bg: var(--ink-100);
+  --header-bg: var(--ink-50);
+
+  --color-text: var(--ink-900);
+  --color-text-secondary: var(--ink-700);
+  --color-text-muted: var(--ink-500);
+  --color-border: var(--ink-400);
+
+  --muted: var(--ink-700);
+  // --border: var(--ink-300);
+  --border: color-mix(in oklab, var(--ink-300) 84%, var(--brand-700) 16%);
+
+  --background-card: var(--ink-200);
+  --background-card-2: var(--ink-300);
+  --background-card-3: var(--ink-400);
+
+  --ghost-button: var(--brand-700);
+  --logo-stroke: var(--brand-700);
+  --logo-fill: var(--ink-300);
+  --on-primary: #ffffff;
+
+  --surface-1: color-mix(in oklab, var(--bg) 94%, white 6%);
+  --surface-2: color-mix(in oklab, var(--bg) 88%, white 12%);
+  --surface-3: color-mix(in oklab, var(--bg) 82%, white 18%);
+}
+
+html[data-theme='dark'] {
+  --bg: var(--ink-800);
+  --header-bg: var(--ink-900);
+
+  --color-text: color-mix(in oklab, var(--ink-50) 88%, white 12%);
+  --color-text-secondary: color-mix(in oklab, var(--ink-200) 88%, white 12%);
+  --color-text-muted: color-mix(
+    in oklab,
+    var(--ink-400) 88%,
+    white 12%
+  ); 
+  --color-border: color-mix(in oklab, var(--ink-600) 88%, white 12%);
+
+  --muted: color-mix(in oklab, var(--ink-600) 40%, white 60%);
+  --border: color-mix(in oklab, var(--ink-900) 68%, var(--ink-600) 32%);
+
+  --background-card: var(--ink-700);
+  --background-card-2: var(--ink-600);
+  --background-card-3: var(--ink-500);
+
+  --ghost-button: var(--color-text);
+  --logo-stroke: var(--ink-300);
+  --logo-fill: var(--brand-700);
+  --primary: var(--brand-700);
+  --primary-dark-mode: #7db4fc;
+  --on-primary: #ffffff;
+
+  --surface-1: color-mix(in oklab, var(--bg) 95%, white 5%);
+  --surface-2: color-mix(in oklab, var(--bg) 91%, white 9%);
+  --surface-3: color-mix(in oklab, var(--bg) 87%, white 13%);
+  --surface-inverse: color-mix(in oklab, var(--color-text) 90%, black 10%);
+  --border-strong: color-mix(in oklab, var(--border) 58%, var(--color-text) 24%);
+  --ring-color: color-mix(in oklab, var(--brand-500) 52%, transparent);
+
+  --card-bg: color-mix(in oklab, var(--bg) 90%, white 10%);
+
+  --danger: #ff4762;
+  --danger-btn: #e11d48;
+  --danger-dark-mode: #ff91a2;
+}
+
+/* Smooth theme transitions */
+:root {
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease;
+}
+html.theme-transition,
+html.theme-transition *,
+html.theme-transition *::before,
+html.theme-transition *::after {
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease !important;
+  transition-delay: 0 !important;
+}

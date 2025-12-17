@@ -1,0 +1,100 @@
+@use '../../../../../styles/partials/variables' as *;
+@use '../../../../../styles/partials/mixins' as *;
+
+.search-suggestions {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background-color: var(--background-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radii-sm);
+  box-shadow: var(--shadow-lg);
+  margin-top: 0.4rem;
+  max-height: 400px;
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  @include theme-scope('dark') {
+    background-color: var(--background-card);
+    border-color: var(--color-border);
+  }
+
+  &-header {
+    padding: 0.8rem 1.2rem;
+    border-bottom: 1px solid var(--color-border);
+    background-color: var(--surface-1);
+
+    @include theme-scope('dark') {
+      background-color: var(--surface-1);
+      border-color: var(--color-border);
+    }
+  }
+
+  &-hint {
+    font-size: var(--font-xs);
+    color: var(--color-text-muted);
+    display: block;
+  }
+
+  &-list {
+    max-height: 320px;
+    overflow-y: auto;
+  }
+
+  &-item {
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+    padding: 1rem 1.2rem;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+    border-bottom: 1px solid var(--color-border);
+
+    &:last-child {
+      border-bottom: none;
+    }
+
+    &:hover,
+    &.selected {
+      background-color: var(--surface-2);
+
+      @include theme-scope('dark') {
+        background-color: var(--surface-2);
+      }
+    }
+
+    &-type {
+      font-size: var(--font-xs);
+      font-weight: 600;
+      color: var(--brand-700);
+      text-transform: uppercase;
+      min-width: 4rem;
+      flex-shrink: 0;
+
+      @include theme-scope('dark') {
+        color: var(--brand-600);
+      }
+    }
+
+    &-text {
+      font-size: var(--font-sm);
+      color: var(--color-text);
+      flex: 1;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+
+      strong {
+        font-weight: 600;
+        color: var(--brand-700);
+
+        @include theme-scope('dark') {
+          color: var(--brand-600);
+        }
+      }
+    }
+  }
+}
+

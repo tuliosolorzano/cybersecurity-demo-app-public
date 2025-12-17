@@ -1,0 +1,197 @@
+// **********
+// Theme mixins
+// **********
+
+// Use this mixin at the top level to generate a theme-rooted block.
+// Example (top-level):
+// @include theme('dark') {
+//   .foo { color: white; }
+// }
+// Emits: html[data-theme='dark'] { .foo { color: white } }
+@mixin theme($mode: 'dark') {
+    @if $mode == 'dark' {
+      html[data-theme='dark'] {
+        @content;
+      }
+    } @else if $mode == 'light' {
+      html[data-theme='light'] {
+        @content;
+      }
+    } @else {
+      html[data-theme='#{$mode}'] {
+        @content;
+      }
+    }
+  }
+  
+  // Use this mixin inside a selector block to emit a selector that applies
+  // when the root html[data-theme=..] is active. It places the html selector
+  // at the root and appends the current selector (#{&}).
+  // Example (nested):
+  // .main-hero-image-overlay {
+  //   @include theme-scope('dark') {
+  //     background: rgba(...);
+  //   }
+  // }
+  // Emits: html[data-theme='dark'] .main-hero-image-overlay { background: ... }
+  @mixin theme-scope($mode: 'dark') {
+    @if $mode == 'dark' {
+      @at-root html[data-theme='dark'] #{&} {
+        @content;
+      }
+    } @else if $mode == 'light' {
+      @at-root html[data-theme='light'] #{&} {
+        @content;
+      }
+    } @else {
+      @at-root html[data-theme='#{$mode}'] #{&} {
+        @content;
+      }
+    }
+  }
+
+@mixin not-last-child {
+  &:not(:last-child) {
+    @content;
+  }
+}
+
+@mixin not-first-child {
+  &:not(:first-child) {
+    @content;
+  }
+}
+
+@mixin grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.6rem;
+  @include devices(tablet-max) {
+    grid-template-columns: 1fr;
+  }
+
+}
+@mixin grid-3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 1.6rem;
+}
+@mixin grid-4 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 1.6rem;
+}
+
+@mixin button {
+  font-size: var(--font-defult);
+  border-radius: 1.6rem; 
+  border: 1px solid transparent; 
+  font-weight: 500; 
+  font-family: inherit; 
+  cursor: pointer; 
+  transition: border-color 0.25s;
+  text-decoration: none;
+}
+
+@mixin input {
+  padding: 1.6rem;
+  font-size: var(--font-defult);
+  border-radius: var(--radii-default);
+  border: 1px solid var(--color-border);
+  background-color: var(--background-card-2);
+  color: var(--color-text);
+  &::placeholder {
+    color: var(--color-text-secondary);
+  }
+}
+
+/* drop-shadow-default */
+@mixin drop-shadow-default {
+  box-shadow: var(--drop-shadow-default);
+}
+
+@mixin card {
+  border-radius: var(--radii-default);
+  border: 1px solid var(--color-border);
+  background-color: var(--background-card);
+}
+
+@mixin devices($breakpoint) {
+  @if $breakpoint == desktop-2xl {
+    // Extra-large desktop: 1441 pixels and up, for ultra-wide or high-definition monitors
+    @media only screen and (min-width: 1441px) {
+      @content;
+    }
+  }
+  @if $breakpoint == desktop-lg {
+    // Large desktop: 1281–1440 pixels, for large desktop monitors and high-resolution screens
+    @media only screen and (min-width: 1281px) and (max-width: 1440px) {
+      @content;
+    }
+  }
+  @if $breakpoint == desktop {
+    // Small desktop and laptop: 1025–1280 pixels, for smaller laptops or desktops
+    @media only screen and (min-width: 1025px) {
+      @content;
+    }
+  }
+  @if $breakpoint == tablet-lg {
+    // Large tablet: 769–1024 pixels, for tablets like the iPad Pro in landscape mode
+    @media only screen and (min-width: 768px) and (max-width: 1024px) {
+      @content;
+    }
+  }
+  @if $breakpoint == tablet-lg-max {
+    // Large tablet: 769–1024 pixels, for tablets like the iPad Pro in landscape mode
+    @media only screen and (max-width: 1024px) {
+      @content;
+    }
+  }
+  @if $breakpoint == tablet-max {
+    @media only screen and (max-width: 767px) {
+      @content;
+    }
+  }
+  @if $breakpoint == tablet {
+    // Small tablet: 601–768 pixels, for tablets like the iPad Mini in portrait mode
+    @media only screen and (min-width: 601px) and (max-width: 767px) {
+      @content;
+    }
+  }
+  @if $breakpoint == mobile-max {
+    @media only screen and (max-width: 600px) {
+      @content;
+    }
+  }
+  @if $breakpoint == mobile {
+    // Small mobile: 481–600 pixels, for smartphones in landscape mode
+    @media only screen and (min-width: 481px) and (max-width: 600px) {
+      @content;
+    }
+  }
+  @if $breakpoint == mobile-sm {
+    // Extra small mobile: Up to 576 pixels, for smartphones and small mobile devices in portrait mode
+    @media only screen and (max-width: 576px) {
+      @content;
+    }
+  }
+  @if $breakpoint == not-mobile {
+    @media only screen and (min-width: 768px) {
+      @content;
+    }
+  }
+  // Usage example
+  // @include devices(mobile) {
+  //   h1 {
+  //     font-size: 2rem;
+  //   }
+  // }
+}
+
+@mixin badge {  
+  padding: 0.8rem;
+  border-radius: var(--radii-sm);
+  font-size: var(--font-sm);
+  font-weight: bold;
+  color: var(--color-text);
+}

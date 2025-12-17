@@ -1,0 +1,182 @@
+@use '../../../../../styles/partials/mixins' as *;
+@use '../../../../../styles/partials/variables' as *;
+
+.filter-impact-card {
+  @include card;
+  padding: 1.6rem;
+}
+
+.filter-impact-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.6rem;
+  
+  h3 {
+    margin: 0;
+    font-size: var(--font-h3);
+    color: var(--color-text);
+  }
+}
+
+.filter-impact-badge {
+  background-color: var(--brand-700);
+  color: var(--color-text-white);
+  padding: 0.8rem  0.8rem;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 0.875rem;
+}
+
+.filter-impact-active-filters {
+  margin-bottom: 1.6rem;
+  padding: 1.6rem;
+  background-color: var(--ink-700);
+  border-radius: 6px;
+}
+
+.filter-impact-label {
+  color: var(--color-text-secondary);
+  margin-bottom: 0.8rem;
+  font-weight: 600;
+  &.text-on-dark {
+    color: var(--color-text-white);
+  }
+}
+
+.filter-impact-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.filter-impact-tag {
+  background-color: var(--brand-700);
+  color: var(--color-text-white);
+  padding: 0.4rem 0.8rem;
+  border-radius: var(--radii-sm);
+  font-size: var(--font-sm);
+  font-weight: 500;
+}
+
+.filter-impact-visualization {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.filter-impact-progress {
+  margin-bottom: 1rem;
+}
+
+.filter-impact-progress-bar {
+  width: 100%;
+  height: 24px;
+  background-color: var(--ink-800);
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+  margin-bottom: 0.5rem;
+  @include devices(tablet-max) {
+    background-color: var(--ink-900);
+  }
+}
+
+  .filter-impact-progress-filled {
+    height: 100%;
+    background: linear-gradient(90deg, #9398ff 0%, #646cff 100%);
+    transition: width 0.3s ease;
+    border-radius: 12px;
+  }
+
+.filter-impact-progress-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: var(--font-sm);
+  color: var(--color-text-secondary);
+}
+
+.filter-impact-severity,
+.filter-impact-kaistatus {
+  margin-top: 1rem;
+}
+
+.filter-impact-comparison {
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
+}
+
+.filter-impact-severity-item,
+.filter-impact-kaistatus-item {
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
+}
+
+.filter-impact-severity-header,
+.filter-impact-kaistatus-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.filter-impact-severity-badge {
+  @include badge;
+  color: var(--color-text-white);
+}
+
+.filter-impact-severity-counts,
+.filter-impact-kaistatus-counts {
+  font-size: var(--font-sm);
+  color: var(--color-text-secondary);
+  font-weight: 600;
+}
+
+.filter-impact-severity-name,
+.filter-impact-kaistatus-name {
+  font-size: var(--font-sm);
+  color: var(--color-text-secondary);
+  font-weight: 500;
+}
+
+.filter-impact-severity-bar,
+.filter-impact-kaistatus-bar {
+  width: 100%;
+  height: 16px;
+  background-color: var(--ink-800);
+  border-radius: 8px;
+  overflow: hidden;
+  @include devices(tablet-max) {
+    background-color: var(--ink-900);
+  }
+}
+
+.filter-impact-severity-filled,
+.filter-impact-kaistatus-filled {
+  height: 100%;
+  transition: width 0.3s ease;
+  border-radius: 8px;
+  background-color: var(--brand-800);
+  @include devices(tablet-max) {
+    background-color: var(--ink-900);
+  }
+}
+
+
+.filter-impact-severity-filled {
+  &.low {
+    background: linear-gradient(90deg, #74b077 0%, #388e3c 100%);
+  }
+  &.medium {
+    background: linear-gradient(90deg, #fcd36c 0%, #fbc02d 100%);
+  }
+  &.high {
+    background: linear-gradient(90deg, #f8a34d 0%, #f57c00 100%);
+  }
+}
+
+.filter-impact-kaistatus-filled {
+  background: linear-gradient(90deg, var(--brand-500) 0%, var(--brand-700) 100%);
+}
+

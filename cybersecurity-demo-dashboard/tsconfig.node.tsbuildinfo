@@ -1,0 +1,1 @@
+{"root":["./vite.config.ts","./scripts/preprocess-large.ts","./scripts/preprocess.ts","./scripts/sample.ts","./scripts/__tests__/preprocess.test.ts"],"version":"5.9.3"}

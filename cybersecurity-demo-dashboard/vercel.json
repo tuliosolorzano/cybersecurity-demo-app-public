@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/((?!shards|summary|timeline|fields.index|robots.txt|.*\\.json|.*\\.svg|.*\\.ico|.*\\.png|.*\\.jpg|.*\\.jpeg|.*\\.gif|.*\\.webp|.*\\.css|.*\\.js|.*\\.woff|.*\\.woff2|.*\\.ttf|.*\\.eot).*)",
+      "destination": "/index.html"
+    }
+  ],
+  "github": {
+    "autoAlias": false
+  }
+}
+

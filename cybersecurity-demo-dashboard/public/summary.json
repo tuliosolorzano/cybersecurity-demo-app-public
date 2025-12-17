@@ -1,0 +1,79 @@
+{
+  "totalCount": 236656,
+  "bySeverity": {
+    "high": 45841,
+    "medium": 127993,
+    "low": 61049,
+    "critical": 1773
+  },
+  "byKaiStatus": {
+    "valid": 207651,
+    "ai-invalid-norisk": 11959,
+    "invalid - norisk": 17046
+  },
+  "byRiskFactor": {
+    "Attack complexity: low": 144929,
+    "Attack vector: network": 67566,
+    "Has fix": 7484,
+    "DoS - High": 8651,
+    "Medium severity": 985,
+    "Recent vulnerability": 1014,
+    "DoS - Low": 2861,
+    "Remote execution": 590,
+    "Package in use": 41,
+    "Exploit exists - POC": 48,
+    "High severity": 29,
+    "Critical severity": 2
+  },
+  "topRiskFactors": [
+    {
+      "name": "Attack complexity: low",
+      "count": 144929
+    },
+    {
+      "name": "Attack vector: network",
+      "count": 67566
+    },
+    {
+      "name": "DoS - High",
+      "count": 8651
+    },
+    {
+      "name": "Has fix",
+      "count": 7484
+    },
+    {
+      "name": "DoS - Low",
+      "count": 2861
+    },
+    {
+      "name": "Recent vulnerability",
+      "count": 1014
+    },
+    {
+      "name": "Medium severity",
+      "count": 985
+    },
+    {
+      "name": "Remote execution",
+      "count": 590
+    },
+    {
+      "name": "Exploit exists - POC",
+      "count": 48
+    },
+    {
+      "name": "Package in use",
+      "count": 41
+    },
+    {
+      "name": "High severity",
+      "count": 29
+    },
+    {
+      "name": "Critical severity",
+      "count": 2
+    }
+  ],
+  "lastUpdated": "2025-11-05T07:20:51.061Z"
+}

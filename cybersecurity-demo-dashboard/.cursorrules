@@ -1,0 +1,10 @@
+# Project-Specific Instructions & Preferences
+
+## Development Server
+- When running `yarn dev`, the process should automatically kill any existing process on port 5173 before starting
+- The dev script should handle port reuse automatically: `lsof -ti:5173 | xargs kill -9 2>/dev/null || true && vite`
+
+## General Guidelines
+- Always check this file for project-specific preferences before making changes
+- When asked to "commit to memory", add the instruction to this file
+

@@ -1,0 +1,40 @@
+{
+  "severities": [
+    "critical",
+    "high",
+    "low",
+    "medium"
+  ],
+  "kaiStatuses": [
+    "ai-invalid-norisk",
+    "invalid - norisk",
+    "valid"
+  ],
+  "riskFactors": [
+    "Attack complexity: low",
+    "Attack vector: network",
+    "Critical severity",
+    "DoS - High",
+    "DoS - Low",
+    "Exploit exists - POC",
+    "Has fix",
+    "High severity",
+    "Medium severity",
+    "Package in use",
+    "Recent vulnerability",
+    "Remote execution"
+  ],
+  "pluginFamilies": [
+    "app",
+    "gem",
+    "go",
+    "jar",
+    "nodejs",
+    "package",
+    "python"
+  ],
+  "dateRange": {
+    "min": "2015-01-09 02:59:11",
+    "max": "2025-01-31 18:15:38"
+  }
+}

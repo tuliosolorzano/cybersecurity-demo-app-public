@@ -1,0 +1,1097 @@
+[
+  {
+    "month": "2015-01",
+    "count": 60,
+    "bySeverity": {
+      "medium": 30,
+      "low": 30
+    }
+  },
+  {
+    "month": "2015-03",
+    "count": 246,
+    "bySeverity": {
+      "medium": 216,
+      "low": 30
+    }
+  },
+  {
+    "month": "2015-04",
+    "count": 6,
+    "bySeverity": {
+      "medium": 5,
+      "low": 1
+    }
+  },
+  {
+    "month": "2015-05",
+    "count": 279,
+    "bySeverity": {
+      "critical": 24,
+      "medium": 250,
+      "low": 4,
+      "high": 1
+    }
+  },
+  {
+    "month": "2015-06",
+    "count": 1,
+    "bySeverity": {
+      "high": 1
+    }
+  },
+  {
+    "month": "2015-07",
+    "count": 622,
+    "bySeverity": {
+      "high": 589,
+      "low": 30,
+      "medium": 3
+    }
+  },
+  {
+    "month": "2015-08",
+    "count": 3,
+    "bySeverity": {
+      "high": 2,
+      "medium": 1
+    }
+  },
+  {
+    "month": "2015-10",
+    "count": 2,
+    "bySeverity": {
+      "low": 2
+    }
+  },
+  {
+    "month": "2015-11",
+    "count": 239,
+    "bySeverity": {
+      "medium": 239
+    }
+  },
+  {
+    "month": "2015-12",
+    "count": 194,
+    "bySeverity": {
+      "high": 14,
+      "low": 120,
+      "medium": 60
+    }
+  },
+  {
+    "month": "2016-01",
+    "count": 8,
+    "bySeverity": {
+      "medium": 7,
+      "low": 1
+    }
+  },
+  {
+    "month": "2016-02",
+    "count": 10,
+    "bySeverity": {
+      "medium": 3,
+      "high": 2,
+      "low": 5
+    }
+  },
+  {
+    "month": "2016-03",
+    "count": 210,
+    "bySeverity": {
+      "low": 90,
+      "medium": 90,
+      "high": 30
+    }
+  },
+  {
+    "month": "2016-04",
+    "count": 14,
+    "bySeverity": {
+      "medium": 14
+    }
+  },
+  {
+    "month": "2016-05",
+    "count": 982,
+    "bySeverity": {
+      "medium": 890,
+      "high": 90,
+      "critical": 2
+    }
+  },
+  {
+    "month": "2016-06",
+    "count": 685,
+    "bySeverity": {
+      "medium": 682,
+      "high": 3
+    }
+  },
+  {
+    "month": "2016-07",
+    "count": 278,
+    "bySeverity": {
+      "medium": 275,
+      "high": 3
+    }
+  },
+  {
+    "month": "2016-08",
+    "count": 281,
+    "bySeverity": {
+      "medium": 48,
+      "low": 30,
+      "high": 203
+    }
+  },
+  {
+    "month": "2016-09",
+    "count": 34,
+    "bySeverity": {
+      "low": 4,
+      "high": 30
+    }
+  },
+  {
+    "month": "2016-10",
+    "count": 38,
+    "bySeverity": {
+      "low": 31,
+      "medium": 7
+    }
+  },
+  {
+    "month": "2016-11",
+    "count": 559,
+    "bySeverity": {
+      "low": 548,
+      "high": 7,
+      "medium": 4
+    }
+  },
+  {
+    "month": "2017-01",
+    "count": 19,
+    "bySeverity": {
+      "low": 4,
+      "medium": 12,
+      "high": 3
+    }
+  },
+  {
+    "month": "2017-02",
+    "count": 12,
+    "bySeverity": {
+      "medium": 10,
+      "low": 2
+    }
+  },
+  {
+    "month": "2017-03",
+    "count": 3037,
+    "bySeverity": {
+      "low": 1783,
+      "medium": 1254
+    }
+  },
+  {
+    "month": "2017-04",
+    "count": 92,
+    "bySeverity": {
+      "high": 26,
+      "medium": 48,
+      "low": 18
+    }
+  },
+  {
+    "month": "2017-05",
+    "count": 293,
+    "bySeverity": {
+      "medium": 57,
+      "low": 233,
+      "high": 1,
+      "critical": 2
+    }
+  },
+  {
+    "month": "2017-06",
+    "count": 45,
+    "bySeverity": {
+      "high": 13,
+      "medium": 31,
+      "low": 1
+    }
+  },
+  {
+    "month": "2017-07",
+    "count": 597,
+    "bySeverity": {
+      "medium": 594,
+      "high": 2,
+      "low": 1
+    }
+  },
+  {
+    "month": "2017-08",
+    "count": 1146,
+    "bySeverity": {
+      "low": 1110,
+      "medium": 32,
+      "high": 4
+    }
+  },
+  {
+    "month": "2017-09",
+    "count": 597,
+    "bySeverity": {
+      "low": 546,
+      "critical": 3,
+      "medium": 48
+    }
+  },
+  {
+    "month": "2017-10",
+    "count": 101,
+    "bySeverity": {
+      "medium": 65,
+      "low": 28,
+      "high": 7,
+      "critical": 1
+    }
+  },
+  {
+    "month": "2017-11",
+    "count": 47,
+    "bySeverity": {
+      "high": 2,
+      "medium": 45
+    }
+  },
+  {
+    "month": "2017-12",
+    "count": 141,
+    "bySeverity": {
+      "medium": 138,
+      "low": 3
+    }
+  },
+  {
+    "month": "2018-01",
+    "count": 715,
+    "bySeverity": {
+      "medium": 698,
+      "critical": 7,
+      "high": 9,
+      "low": 1
+    }
+  },
+  {
+    "month": "2018-02",
+    "count": 338,
+    "bySeverity": {
+      "critical": 12,
+      "high": 6,
+      "medium": 312,
+      "low": 8
+    }
+  },
+  {
+    "month": "2018-03",
+    "count": 811,
+    "bySeverity": {
+      "low": 582,
+      "medium": 229
+    }
+  },
+  {
+    "month": "2018-04",
+    "count": 917,
+    "bySeverity": {
+      "medium": 387,
+      "low": 524,
+      "high": 6
+    }
+  },
+  {
+    "month": "2018-05",
+    "count": 541,
+    "bySeverity": {
+      "high": 8,
+      "medium": 482,
+      "low": 51
+    }
+  },
+  {
+    "month": "2018-06",
+    "count": 1539,
+    "bySeverity": {
+      "medium": 1044,
+      "low": 484,
+      "critical": 2,
+      "high": 9
+    }
+  },
+  {
+    "month": "2018-07",
+    "count": 79,
+    "bySeverity": {
+      "medium": 40,
+      "low": 25,
+      "high": 14
+    }
+  },
+  {
+    "month": "2018-08",
+    "count": 1102,
+    "bySeverity": {
+      "low": 773,
+      "high": 265,
+      "medium": 64
+    }
+  },
+  {
+    "month": "2018-09",
+    "count": 702,
+    "bySeverity": {
+      "low": 455,
+      "medium": 246,
+      "high": 1
+    }
+  },
+  {
+    "month": "2018-10",
+    "count": 2197,
+    "bySeverity": {
+      "low": 1472,
+      "medium": 721,
+      "high": 4
+    }
+  },
+  {
+    "month": "2018-11",
+    "count": 64,
+    "bySeverity": {
+      "high": 8,
+      "medium": 56
+    }
+  },
+  {
+    "month": "2018-12",
+    "count": 519,
+    "bySeverity": {
+      "medium": 515,
+      "high": 4
+    }
+  },
+  {
+    "month": "2019-01",
+    "count": 1793,
+    "bySeverity": {
+      "critical": 15,
+      "high": 87,
+      "medium": 984,
+      "low": 707
+    }
+  },
+  {
+    "month": "2019-02",
+    "count": 2064,
+    "bySeverity": {
+      "high": 3,
+      "medium": 1080,
+      "low": 981
+    }
+  },
+  {
+    "month": "2019-03",
+    "count": 1624,
+    "bySeverity": {
+      "high": 73,
+      "medium": 1551
+    }
+  },
+  {
+    "month": "2019-04",
+    "count": 1266,
+    "bySeverity": {
+      "medium": 906,
+      "high": 357,
+      "low": 3
+    }
+  },
+  {
+    "month": "2019-05",
+    "count": 2117,
+    "bySeverity": {
+      "high": 24,
+      "medium": 1234,
+      "low": 848,
+      "critical": 11
+    }
+  },
+  {
+    "month": "2019-06",
+    "count": 1161,
+    "bySeverity": {
+      "high": 63,
+      "medium": 1082,
+      "critical": 11,
+      "low": 5
+    }
+  },
+  {
+    "month": "2019-07",
+    "count": 3867,
+    "bySeverity": {
+      "high": 71,
+      "medium": 2241,
+      "low": 1545,
+      "critical": 10
+    }
+  },
+  {
+    "month": "2019-08",
+    "count": 1013,
+    "bySeverity": {
+      "high": 514,
+      "medium": 484,
+      "low": 4,
+      "critical": 11
+    }
+  },
+  {
+    "month": "2019-09",
+    "count": 2111,
+    "bySeverity": {
+      "medium": 1237,
+      "low": 851,
+      "critical": 10,
+      "high": 13
+    }
+  },
+  {
+    "month": "2019-10",
+    "count": 3085,
+    "bySeverity": {
+      "medium": 1334,
+      "high": 73,
+      "critical": 279,
+      "low": 1399
+    }
+  },
+  {
+    "month": "2019-11",
+    "count": 1265,
+    "bySeverity": {
+      "medium": 611,
+      "high": 412,
+      "low": 242
+    }
+  },
+  {
+    "month": "2019-12",
+    "count": 1666,
+    "bySeverity": {
+      "medium": 765,
+      "low": 613,
+      "critical": 26,
+      "high": 262
+    }
+  },
+  {
+    "month": "2020-01",
+    "count": 7806,
+    "bySeverity": {
+      "medium": 3123,
+      "high": 1486,
+      "low": 3166,
+      "critical": 31
+    }
+  },
+  {
+    "month": "2020-02",
+    "count": 1698,
+    "bySeverity": {
+      "high": 565,
+      "critical": 11,
+      "low": 760,
+      "medium": 362
+    }
+  },
+  {
+    "month": "2020-03",
+    "count": 2202,
+    "bySeverity": {
+      "medium": 608,
+      "high": 773,
+      "critical": 17,
+      "low": 804
+    }
+  },
+  {
+    "month": "2020-04",
+    "count": 3270,
+    "bySeverity": {
+      "high": 725,
+      "low": 1314,
+      "medium": 1220,
+      "critical": 11
+    }
+  },
+  {
+    "month": "2020-05",
+    "count": 1894,
+    "bySeverity": {
+      "medium": 330,
+      "high": 606,
+      "low": 942,
+      "critical": 16
+    }
+  },
+  {
+    "month": "2020-06",
+    "count": 1887,
+    "bySeverity": {
+      "high": 584,
+      "medium": 771,
+      "low": 532
+    }
+  },
+  {
+    "month": "2020-07",
+    "count": 4319,
+    "bySeverity": {
+      "high": 1386,
+      "medium": 2698,
+      "low": 235
+    }
+  },
+  {
+    "month": "2020-08",
+    "count": 264,
+    "bySeverity": {
+      "high": 222,
+      "medium": 41,
+      "low": 1
+    }
+  },
+  {
+    "month": "2020-09",
+    "count": 1456,
+    "bySeverity": {
+      "medium": 928,
+      "high": 353,
+      "low": 175
+    }
+  },
+  {
+    "month": "2020-10",
+    "count": 8410,
+    "bySeverity": {
+      "low": 1565,
+      "medium": 6841,
+      "high": 3,
+      "critical": 1
+    }
+  },
+  {
+    "month": "2020-11",
+    "count": 720,
+    "bySeverity": {
+      "low": 12,
+      "medium": 428,
+      "high": 280
+    }
+  },
+  {
+    "month": "2020-12",
+    "count": 3710,
+    "bySeverity": {
+      "high": 644,
+      "low": 1403,
+      "medium": 1663
+    }
+  },
+  {
+    "month": "2021-01",
+    "count": 1911,
+    "bySeverity": {
+      "high": 1012,
+      "medium": 896,
+      "low": 3
+    }
+  },
+  {
+    "month": "2021-02",
+    "count": 1453,
+    "bySeverity": {
+      "medium": 766,
+      "high": 344,
+      "low": 343
+    }
+  },
+  {
+    "month": "2021-03",
+    "count": 2173,
+    "bySeverity": {
+      "medium": 875,
+      "low": 1188,
+      "high": 103,
+      "critical": 7
+    }
+  },
+  {
+    "month": "2021-04",
+    "count": 2109,
+    "bySeverity": {
+      "medium": 1469,
+      "low": 595,
+      "high": 43,
+      "critical": 2
+    }
+  },
+  {
+    "month": "2021-05",
+    "count": 2388,
+    "bySeverity": {
+      "medium": 2050,
+      "high": 289,
+      "low": 21,
+      "critical": 28
+    }
+  },
+  {
+    "month": "2021-06",
+    "count": 1499,
+    "bySeverity": {
+      "low": 55,
+      "medium": 389,
+      "critical": 264,
+      "high": 791
+    }
+  },
+  {
+    "month": "2021-07",
+    "count": 4831,
+    "bySeverity": {
+      "medium": 3700,
+      "high": 642,
+      "low": 489
+    }
+  },
+  {
+    "month": "2021-08",
+    "count": 1522,
+    "bySeverity": {
+      "medium": 1290,
+      "low": 74,
+      "high": 145,
+      "critical": 13
+    }
+  },
+  {
+    "month": "2021-09",
+    "count": 1917,
+    "bySeverity": {
+      "medium": 1041,
+      "high": 508,
+      "low": 365,
+      "critical": 3
+    }
+  },
+  {
+    "month": "2021-10",
+    "count": 3245,
+    "bySeverity": {
+      "high": 645,
+      "low": 869,
+      "medium": 1731
+    }
+  },
+  {
+    "month": "2021-11",
+    "count": 298,
+    "bySeverity": {
+      "medium": 81,
+      "high": 92,
+      "low": 121,
+      "critical": 4
+    }
+  },
+  {
+    "month": "2021-12",
+    "count": 1216,
+    "bySeverity": {
+      "medium": 874,
+      "critical": 277,
+      "high": 26,
+      "low": 39
+    }
+  },
+  {
+    "month": "2022-01",
+    "count": 7855,
+    "bySeverity": {
+      "high": 566,
+      "critical": 21,
+      "medium": 6840,
+      "low": 428
+    }
+  },
+  {
+    "month": "2022-02",
+    "count": 1985,
+    "bySeverity": {
+      "medium": 529,
+      "high": 1447,
+      "low": 4,
+      "critical": 5
+    }
+  },
+  {
+    "month": "2022-03",
+    "count": 1653,
+    "bySeverity": {
+      "medium": 484,
+      "low": 841,
+      "high": 328
+    }
+  },
+  {
+    "month": "2022-04",
+    "count": 4523,
+    "bySeverity": {
+      "low": 1002,
+      "medium": 2216,
+      "high": 1268,
+      "critical": 37
+    }
+  },
+  {
+    "month": "2022-05",
+    "count": 4795,
+    "bySeverity": {
+      "medium": 3265,
+      "critical": 60,
+      "low": 456,
+      "high": 1014
+    }
+  },
+  {
+    "month": "2022-06",
+    "count": 1023,
+    "bySeverity": {
+      "high": 41,
+      "critical": 21,
+      "medium": 379,
+      "low": 582
+    }
+  },
+  {
+    "month": "2022-07",
+    "count": 1447,
+    "bySeverity": {
+      "high": 609,
+      "medium": 819,
+      "critical": 7,
+      "low": 12
+    }
+  },
+  {
+    "month": "2022-08",
+    "count": 3153,
+    "bySeverity": {
+      "medium": 1340,
+      "high": 1666,
+      "critical": 19,
+      "low": 128
+    }
+  },
+  {
+    "month": "2022-09",
+    "count": 4776,
+    "bySeverity": {
+      "low": 781,
+      "medium": 3313,
+      "high": 681,
+      "critical": 1
+    }
+  },
+  {
+    "month": "2022-10",
+    "count": 3274,
+    "bySeverity": {
+      "medium": 2033,
+      "low": 600,
+      "high": 509,
+      "critical": 132
+    }
+  },
+  {
+    "month": "2022-11",
+    "count": 2304,
+    "bySeverity": {
+      "medium": 930,
+      "low": 999,
+      "high": 373,
+      "critical": 2
+    }
+  },
+  {
+    "month": "2022-12",
+    "count": 2329,
+    "bySeverity": {
+      "high": 1401,
+      "medium": 735,
+      "critical": 192,
+      "low": 1
+    }
+  },
+  {
+    "month": "2023-01",
+    "count": 1869,
+    "bySeverity": {
+      "low": 1365,
+      "medium": 450,
+      "high": 50,
+      "critical": 4
+    }
+  },
+  {
+    "month": "2023-02",
+    "count": 2938,
+    "bySeverity": {
+      "medium": 1697,
+      "low": 403,
+      "high": 838
+    }
+  },
+  {
+    "month": "2023-03",
+    "count": 4772,
+    "bySeverity": {
+      "medium": 2963,
+      "high": 1079,
+      "low": 728,
+      "critical": 2
+    }
+  },
+  {
+    "month": "2023-04",
+    "count": 5357,
+    "bySeverity": {
+      "high": 1340,
+      "medium": 3131,
+      "low": 866,
+      "critical": 20
+    }
+  },
+  {
+    "month": "2023-05",
+    "count": 2055,
+    "bySeverity": {
+      "high": 571,
+      "low": 1190,
+      "medium": 286,
+      "critical": 8
+    }
+  },
+  {
+    "month": "2023-06",
+    "count": 4811,
+    "bySeverity": {
+      "medium": 3989,
+      "high": 724,
+      "low": 98
+    }
+  },
+  {
+    "month": "2023-07",
+    "count": 2433,
+    "bySeverity": {
+      "medium": 1226,
+      "high": 241,
+      "low": 957,
+      "critical": 9
+    }
+  },
+  {
+    "month": "2023-08",
+    "count": 2725,
+    "bySeverity": {
+      "medium": 1612,
+      "high": 649,
+      "low": 453,
+      "critical": 11
+    }
+  },
+  {
+    "month": "2023-09",
+    "count": 3017,
+    "bySeverity": {
+      "high": 169,
+      "low": 2165,
+      "medium": 681,
+      "critical": 2
+    }
+  },
+  {
+    "month": "2023-10",
+    "count": 4195,
+    "bySeverity": {
+      "high": 1362,
+      "medium": 2633,
+      "low": 155,
+      "critical": 45
+    }
+  },
+  {
+    "month": "2023-11",
+    "count": 3381,
+    "bySeverity": {
+      "high": 1096,
+      "medium": 1410,
+      "low": 871,
+      "critical": 4
+    }
+  },
+  {
+    "month": "2023-12",
+    "count": 4834,
+    "bySeverity": {
+      "medium": 4013,
+      "high": 53,
+      "low": 767,
+      "critical": 1
+    }
+  },
+  {
+    "month": "2024-01",
+    "count": 3153,
+    "bySeverity": {
+      "high": 1421,
+      "medium": 906,
+      "low": 824,
+      "critical": 2
+    }
+  },
+  {
+    "month": "2024-02",
+    "count": 3801,
+    "bySeverity": {
+      "medium": 2600,
+      "high": 369,
+      "low": 832
+    }
+  },
+  {
+    "month": "2024-03",
+    "count": 5561,
+    "bySeverity": {
+      "high": 2973,
+      "medium": 1612,
+      "low": 976
+    }
+  },
+  {
+    "month": "2024-04",
+    "count": 3373,
+    "bySeverity": {
+      "high": 1197,
+      "medium": 1700,
+      "low": 475,
+      "critical": 1
+    }
+  },
+  {
+    "month": "2024-05",
+    "count": 4027,
+    "bySeverity": {
+      "low": 1409,
+      "medium": 2148,
+      "high": 469,
+      "critical": 1
+    }
+  },
+  {
+    "month": "2024-06",
+    "count": 2847,
+    "bySeverity": {
+      "medium": 883,
+      "low": 1933,
+      "critical": 20,
+      "high": 11
+    }
+  },
+  {
+    "month": "2024-07",
+    "count": 3875,
+    "bySeverity": {
+      "high": 2020,
+      "low": 841,
+      "medium": 1012,
+      "critical": 2
+    }
+  },
+  {
+    "month": "2024-08",
+    "count": 3215,
+    "bySeverity": {
+      "medium": 1602,
+      "high": 228,
+      "low": 1374,
+      "critical": 11
+    }
+  },
+  {
+    "month": "2024-09",
+    "count": 3422,
+    "bySeverity": {
+      "medium": 1192,
+      "low": 1420,
+      "high": 810
+    }
+  },
+  {
+    "month": "2024-10",
+    "count": 5634,
+    "bySeverity": {
+      "medium": 4772,
+      "low": 702,
+      "high": 142,
+      "critical": 18
+    }
+  },
+  {
+    "month": "2024-11",
+    "count": 2135,
+    "bySeverity": {
+      "medium": 1663,
+      "high": 338,
+      "low": 134
+    }
+  },
+  {
+    "month": "2024-12",
+    "count": 3006,
+    "bySeverity": {
+      "high": 839,
+      "low": 570,
+      "medium": 1595,
+      "critical": 2
+    }
+  },
+  {
+    "month": "2025-01",
+    "count": 5471,
+    "bySeverity": {
+      "low": 2408,
+      "high": 1363,
+      "medium": 1698,
+      "critical": 2
+    }
+  }
+]

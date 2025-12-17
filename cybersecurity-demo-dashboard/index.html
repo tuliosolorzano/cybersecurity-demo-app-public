@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cyber Security App - Security Vulnerability Management</title>
+    <meta
+      name="description"
+      content="Security Vulnerability Dashboard - Analyze and manage security vulnerabilities with advanced filtering, real-time search suggestions, interactive charts, and comprehensive vulnerability details."
+    />
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="icon" type="image/svg+xml" href="/tulio-solorzano-logo.svg" />
+    <!-- Critical CSS - Inlined to prevent render blocking -->
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html {
+        font-size: 62.5%;
+      }
+      html,
+      body {
+        height: 100%;
+      }
+      body {
+        font: 500 clamp(1.4rem, 2vw, 1.6rem) / 1.6 sans-serif;
+        font-family:
+          system-ui,
+          -apple-system,
+          'Segoe UI',
+          Roboto,
+          Inter,
+          'Helvetica Neue',
+          Arial,
+          'Noto Sans',
+          'Apple Color Emoji',
+          'Segoe UI Emoji';
+        margin: 0;
+        min-width: 320px;
+        min-height: 100vh;
+        height: 100%;
+        background-color: #f6f9ff;
+        color: #0c1422;
+        transition:
+          background-color 0.25s ease,
+          color 0.25s ease;
+      }
+      #root {
+        width: 100%;
+        min-height: 100vh;
+        background-color: #f6f9ff;
+        color: #0c1422;
+      }
+      .layout {
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+      }
+      header {
+        background-color: #fbfdff;
+        border-bottom: 1px solid #d6e3f3;
+        padding: 1.6rem;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        position: relative;
+        z-index: 100;
+      }
+      header nav {
+        display: flex;
+        align-items: center;
+        gap: 1.6rem;
+      }
+      header nav .logo {
+        margin: 0;
+        font-size: clamp(1.8rem, 2vw, 2rem);
+        font-weight: 500;
+        line-height: 1.6;
+      }
+      header nav .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 1.6rem;
+      }
+      header nav .nav-links a {
+        color: #056cf2;
+        font-size: clamp(1.6rem, 2vw, 1.8rem);
+        font-weight: 500;
+        line-height: 1.6;
+        text-decoration: none;
+      }
+      header .toggles {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+      }
+      main {
+        flex: 1;
+        padding: 1.6rem;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
